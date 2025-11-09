@@ -1,0 +1,20 @@
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data files (users will add their own)
+*.csv
+train.csv
+test.csv
+submission.csv
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
